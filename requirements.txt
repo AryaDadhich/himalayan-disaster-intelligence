@@ -1,0 +1,12 @@
+earthengine-api
+geemap
+geopandas
+rasterio
+rioxarray
+xarray
+numpy
+pandas
+matplotlib
+jupyterlab
+python-dotenv
+requests

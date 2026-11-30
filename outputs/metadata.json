@@ -1,0 +1,9 @@
+{
+    "study_area": "Kullu, Himachal Pradesh, India",
+    "dataset": "COPERNICUS/S2_SR_HARMONIZED",
+    "start_date": "2023-07-01",
+    "end_date": "2023-10-01",
+    "number_of_scenes": 91,
+    "composite_method": "Median",
+    "cloud_mask": "Sentinel-2 SCL"
+}
