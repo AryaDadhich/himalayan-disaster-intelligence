@@ -1,6 +1,8 @@
-# Himalayan Disaster Intelligence
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/635652de-0ffc-4776-8ba5-a35bcd344ac8" /># Himalayan Disaster Intelligence
 
-I was once rescued in the mountains during a disaster. I saw how little warning the people living there got, and I've wanted to work on that problem ever since. This project is my attempt to do that with satellite data.
+On a mountain trek, I watched small streams swell into rivers that wiped out every route back, and I had to be rescued by Indian Army.
+![Flooded trail after the nalas overflowed](assets/image.jpeg)
+I saw how little warning the people living there got, and I've wanted to work on that problem ever since. This project is my attempt to do that with satellite data.
 
 **Current question: how fast are Himachal Pradesh's glacial lakes growing, and which ones should we be most worried about?**
 
