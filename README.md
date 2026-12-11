@@ -2,8 +2,8 @@
 
 On a mountain trek, I watched small streams swell into rivers that wiped out every route back, and I had to be rescued by the Indian Army. I saw how little warning the people living there got, and I've wanted to work on that problem ever since. This project is my attempt to do that with satellite data.
 
-<p align="center">
-  <img src="assets/image.jpeg" alt="Flooded trail after the nalas overflowed" width="350">
+<p align="left">
+  <img src="assets/image.jpeg" alt="Flooded trail after the nalas overflowed" width="250">
 </p>
 
 **Current question: how fast are Himachal Pradesh's glacial lakes growing, and which ones should we be most worried about?**
